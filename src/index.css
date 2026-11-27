@@ -1,0 +1,169 @@
+html, body, #root {
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+
+@import "tailwindcss";
+
+/* --- CUSTOM UTILITIES --- */
+
+/* Primary */
+@utility text-primary-400 { color: var(--color-primary-400); }
+@utility text-primary-500 { color: var(--color-primary-500); }
+@utility bg-primary-400 { background-color: var(--color-primary-400); }
+@utility bg-primary-500 { background-color: var(--color-primary-500); }
+@utility border-primary-500 { border-color: var(--color-primary-500); }
+
+/* Accent */
+@utility text-accent-500 { color: var(--color-accent-500); }
+@utility bg-accent-500 { background-color: var(--color-accent-500); }
+@utility bg-accent-400 { background-color: var(--color-accent-400); }
+
+/* Base semantic colors */
+@utility bg-page { background: var(--bg); }
+@utility bg-surface { background: var(--surface); }
+@utility text-text { color: var(--text-primary); }
+@utility text-muted { color: var(--muted); }
+@utility border-borderc { border-color: var(--border); }
+@utility text-money { color: var(--money); }
+@utility bg-money { background-color: var(--money); }
+
+/* Radius */
+@utility rounded-card { border-radius: 14px; }
+
+/* Glassmorphism helpers */
+@utility bg-glass { background-color: var(--glass-bg); }
+@utility border-glass { border-color: var(--glass-border); }
+@utility border-button { border-color: var(--button-border); }
+
+/* Light + Dark theme main gradient */
+@utility bg-main-gradient {background: var(--main-gradient);}
+@utility bg-main-gradient2 {background: var(--main-gradient2);}
+
+/* Form control accent */
+@utility accent-accent-500 {
+  accent-color: var(--color-accent-500);
+}
+
+
+/* --- LIGHT THEME — DEFAULT --- */
+:root {
+  /* Primary / Brand */
+  --color-primary-500: #720632;
+  --color-primary-400: #970A44;
+
+  /* Accent */
+  --color-accent-500: #1C4668;
+  --color-accent-400: #0f3c61;
+
+  /* Surface / Page */
+  --bg: #fff;
+  --surface: #F4F2EE;
+
+  /* Typography */
+  --text-primary: #0f1724;
+  --muted: rgba(15, 23, 42, 0.60);
+
+  /* Misc */
+  --border: #e6e6e6;
+  --money: #10b981;
+
+  /* Button */
+  --button-border: rgba(136, 136, 136, 0.8);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: #bfbfbf;
+  --glass-blur: 8px;
+
+  /* Layout */
+  --header-height: 72px;
+  --footer-height: 64px;
+
+  /* Gradient */
+  --main-gradient: linear-gradient(90deg, var(--color-primary-500), var(--color-accent-500));
+  --main-gradient2: linear-gradient(180deg, var(--color-primary-500), var(--color-accent-500));
+}
+
+
+
+/* --- DARK THEME --- */
+[data-theme="dark"] {
+  --color-primary-500: #970A44;
+  --color-primary-400: #720632;
+
+  --color-accent-500: #5b1736;
+  --color-accent-400: #5b1736;
+
+  --bg: linear-gradient(180deg, #0b0610, #120812); 
+  --surface: #000;
+
+  --text-primary: #F6F4EB;
+  --muted: rgba(246, 244, 235, 0.65);
+
+  --border: rgba(255, 255, 255, 0.06);
+  --money: #34d399;
+
+  --button-border: #706a70;
+
+  --glass-bg: rgba(255, 255, 255, 0.02);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: 8px;
+
+  --main-gradient: linear-gradient(90deg, var(--color-primary-400), var(--color-accent-500));
+}
+
+
+
+@layer utilities {
+  @keyframes slideIn {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(0); }
+  }
+
+  @keyframes slideOut {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(100%); }
+  }
+
+  .animate-slideIn {
+    animation: slideIn 0.3s ease-out forwards;
+  }
+
+  .animate-slideOut {
+    animation: slideOut 0.3s ease-in forwards;
+  }
+}
+
+
+.scrollbar-min::-webkit-scrollbar {
+  width: 3px;
+}
+
+.scrollbar-min {
+  scrollbar-width: thin;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

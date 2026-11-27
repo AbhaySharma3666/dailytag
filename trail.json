@@ -1,0 +1,473 @@
+[
+    [
+        {
+            "fullName": "Danendra Kumar Sahu",
+            "email": "danendrakumarsahu943@gmail.com",
+            "occupation": "Broker",
+            "phone": "9755934890",
+            "bio": "Being a Visionary",
+            "walletBalance": 306,
+            "avgRating": 0
+        },
+        {
+            "city": "Durg",
+            "state": "Chhattisgarh",
+            "country": "India"
+        }
+    ],
+    [
+        {
+            "title": "Broken Window Frame Repair",
+            "description": "Wooden window frame has cracks and needs reinforcement.",
+            "amount": 220,
+            "currency": "INR",
+            "tags": [
+                "carpentry",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-15",
+            "lat": 22.293877,
+            "long": 73.358901,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Utopia Food Court, Parul University, Vadodara"
+        },
+        {
+            "title": "Classroom Door Alignment",
+            "description": "Wooden classroom door is scraping the floor and needs alignment.",
+            "amount": 180,
+            "currency": "INR",
+            "tags": [
+                "door",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-17",
+            "lat": 22.289951,
+            "long": 73.361868,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Architectural Building, Parul University, Vadodara"
+        },
+        {
+            "title": "Office Table Drawer Fix",
+            "description": "Drawer is stuck and sliding rails need repair.",
+            "amount": 140,
+            "currency": "INR",
+            "tags": [
+                "furniture",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-18",
+            "lat": 22.288604,
+            "long": 73.362931,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul BBA Building, Vadodara"
+        },
+        {
+            "title": "Conference Room Chair Repair",
+            "description": "Multiple wooden chairs have loose screws and joints.",
+            "amount": 260,
+            "currency": "INR",
+            "tags": [
+                "furniture",
+                "maintenance"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-20",
+            "lat": 22.289222,
+            "long": 73.362024,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul MBA Building, Vadodara"
+        },
+        {
+            "title": "Park Bench Restoration",
+            "description": "Wooden park bench requires sanding and tightening.",
+            "amount": 300,
+            "currency": "INR",
+            "tags": [
+                "outdoor",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-22",
+            "lat": 22.291064,
+            "long": 73.364114,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Watcher's Park, Parul University, Vadodara"
+        },
+        {
+            "title": "Underpass Wooden Signboard Fix",
+            "description": "Directional wooden signboard is loose and needs refitting.",
+            "amount": 130,
+            "currency": "INR",
+            "tags": [
+                "installation",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-24",
+            "lat": 22.288746,
+            "long": 73.362822,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Tunnel, Parul University, Vadodara"
+        },
+        {
+            "title": "Auditorium Stage Panel Repair",
+            "description": "Stage side wooden panel is partially detached.",
+            "amount": 320,
+            "currency": "INR",
+            "tags": [
+                "carpentry",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-26",
+            "lat": 22.293013,
+            "long": 73.367195,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Medical Auditorium, Parul University, Vadodara"
+        },
+        {
+            "title": "Admin Desk Wood Polish",
+            "description": "Office desk surface needs polishing and minor repairs.",
+            "amount": 200,
+            "currency": "INR",
+            "tags": [
+                "polish",
+                "maintenance"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-28",
+            "lat": 22.288700,
+            "long": 73.363914,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Admin Block, Parul University, Vadodara"
+        },
+        {
+            "title": "Food Court Counter Door Fix",
+            "description": "Small wooden counter door is broken and needs replacement.",
+            "amount": 170,
+            "currency": "INR",
+            "tags": [
+                "repair",
+                "woodwork"
+            ],
+            "category": "home-service",
+            "deadline": "2025-12-30",
+            "lat": 22.293820,
+            "long": 73.365891,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Capitol Crust, Parul University, Vadodara"
+        },
+        {
+            "title": "Gym Reception Desk Repair",
+            "description": "Front wooden panel is loose and requires fixing.",
+            "amount": 240,
+            "currency": "INR",
+            "tags": [
+                "carpentry",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-02",
+            "lat": 22.290027,
+            "long": 73.364991,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "PU Fitness Gym, Parul University, Vadodara"
+        },
+        {
+            "title": "Food Court Wooden Rack Fix",
+            "description": "Storage rack is unstable and needs strengthening.",
+            "amount": 210,
+            "currency": "INR",
+            "tags": [
+                "storage",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-04",
+            "lat": 22.291332,
+            "long": 73.363689,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Greenzy Food Court, Parul University, Vadodara"
+        },
+        {
+            "title": "Medical Area Cabinet Repair",
+            "description": "Wooden medicine storage cabinet door is not closing properly.",
+            "amount": 190,
+            "currency": "INR",
+            "tags": [
+                "cabinet",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-06",
+            "lat": 22.289347,
+            "long": 73.365638,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Medical Canteen, Parul University, Vadodara"
+        },
+        {
+            "title": "Main Gate Security Desk Fix",
+            "description": "Wooden security desk has damaged edges.",
+            "amount": 230,
+            "currency": "INR",
+            "tags": [
+                "repair",
+                "maintenance"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-08",
+            "lat": 22.287681,
+            "long": 73.364538,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul University Main Gate, Vadodara, Gujarat 391760"
+        },
+        {
+            "title": "Gate No 3 Notice Board Repair",
+            "description": "Wooden notice board is cracked and needs repair.",
+            "amount": 150,
+            "currency": "INR",
+            "tags": [
+                "notice-board",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-10",
+            "lat": 22.287607,
+            "long": 73.363028,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul University Gate No 3, Vadodara, Gujarat 391760"
+        },
+        {
+            "title": "BBA Block Shelf Installation",
+            "description": "New wooden wall-mounted shelf installation required.",
+            "amount": 340,
+            "currency": "INR",
+            "tags": [
+                "installation",
+                "carpentry"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-12",
+            "lat": 22.288604,
+            "long": 73.362931,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul BBA Building, Vadodara"
+        },
+        {
+            "title": "MBA Block Podium Repair",
+            "description": "Wooden podium has loose joints and requires tightening.",
+            "amount": 210,
+            "currency": "INR",
+            "tags": [
+                "repair",
+                "woodwork"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-14",
+            "lat": 22.289222,
+            "long": 73.362024,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Parul MBA Building, Vadodara"
+        },
+        {
+            "title": "Architectural Lab Cabinet Fix",
+            "description": "Cabinet hinges are loose and need replacement.",
+            "amount": 175,
+            "currency": "INR",
+            "tags": [
+                "cabinet",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-16",
+            "lat": 22.289951,
+            "long": 73.361868,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Architectural Building, Parul University, Vadodara"
+        },
+        {
+            "title": "Football Ground Equipment Box Repair",
+            "description": "Wooden equipment storage box is damaged.",
+            "amount": 260,
+            "currency": "INR",
+            "tags": [
+                "storage",
+                "repair"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-18",
+            "lat": 22.289581,
+            "long": 73.362798,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "BBA Football Ground, Parul University, Vadodara"
+        },
+        {
+            "title": "Park Information Board Fix",
+            "description": "Wooden information board needs refitting and polishing.",
+            "amount": 195,
+            "currency": "INR",
+            "tags": [
+                "repair",
+                "polish"
+            ],
+            "category": "home-service",
+            "deadline": "2026-01-20",
+            "lat": 22.291064,
+            "long": 73.364114,
+            "city": "Vadodara",
+            "state": "Gujarat",
+            "country": "India",
+            "pincode": "391760",
+            "fullAddress": "Watcher's Park, Parul University, Vadodara"
+        }
+    ],
+    [
+        {
+            "statusCode": 200,
+            "data": {
+                "page": 1,
+                "limit": 10,
+                "hasMore": true,
+                "total": 31,
+                "tasks": [
+                    {
+                        "_id": "...",
+                        "title": "sfhsfsghdfvsfvsd",
+                        "description": "ssfvsdvfjsvdfjvsdjfjsvdfjvsdf",
+                        "amount": 221,
+                        "currency": "INR",
+                        "status": "OPEN",
+                        "creatorId": {
+                            "_id": "...",
+                            "fullName": "Raaju Thakur",
+                            "email": "...",
+                            "occupation": "",
+                            "phone": "..."
+                        },
+                        "tags": [
+                            "sfsdfsd"
+                        ],
+                        "category": "Other",
+                        "location": {
+                            "type": "Point",
+                            "coordinates": [
+                                73.364538,
+                                22.287681
+                            ],
+                            "city": "Vadodara",
+                            "state": "Gujarat",
+                            "country": "India",
+                            "pincode": "391760",
+                            "fullAddress": "Parul University Main Gate, Vadodara, Gujarat 391760"
+                        },
+                        "deadline": "2026-01-28T08:11:00.000Z",
+                        "createdAt": "2026-01-20T02:41:18.544Z",
+                        "updatedAt": "2026-01-20T02:41:18.544Z",
+                        "__v": 0
+                    },
+                    {
+                        "_id": "...",
+                        "title": "aergdrg",
+                        "description": "sdfgsdgsdfg",
+                        "amount": 234,
+                        "currency": "INR",
+                        "status": "ACCEPTED",
+                        "creatorId": {
+                            "_id": "...",
+                            "fullName": "Ankita Gupta",
+                            "email": "....",
+                            "occupation": "",
+                            "phone": "..."
+                        },
+                        "tags": [
+                            "urgent"
+                        ],
+                        "category": "Shopping",
+                        "location": {
+                            "type": "Point",
+                            "coordinates": [
+                                73.364538,
+                                22.287681
+                            ],
+                            "city": "Vadodara",
+                            "state": "Gujarat",
+                            "country": "India",
+                            "pincode": "391760",
+                            "fullAddress": "Parul University Main Gate, Vadodara, Gujarat 391760"
+                        },
+                        "deadline": "2026-01-22T17:08:00.000Z",
+                        "createdAt": "2026-01-19T11:39:04.874Z",
+                        "updatedAt": "2026-01-19T15:05:45.962Z",
+                        "__v": 0,
+                        "acceptedBy": {
+                            "_id": "...",
+                            "fullName": "Raaju Thakur",
+                            "email": "...",
+                            "occupation": "",
+                            "phone": "..."
+                        }
+                    }
+                ]
+            },
+            "message": "Tasks fetched successfully",
+            "success": true
+        }
+    ]
+]
