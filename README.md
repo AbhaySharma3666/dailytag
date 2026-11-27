@@ -30,6 +30,8 @@ Everyday life is full of small, time-sensitive tasks—deliveries, errands, acad
 
 **DailyTag** bridges this gap through a **hyperlocal micro-task marketplace** where anyone can post a task in simple text with a budget, and nearby helpers can accept, coordinate in real time, complete the work, and earn through an in-app wallet.
 
+**Simple way :-** The main idea behind DailyTag is to create a platform where people who need help with everyday tasks can connect with nearby individuals who are willing to complete those tasks for a small payment. It makes getting everyday work done easier while providing students and local helpers with flexible earning opportunities.
+
 <details>
 <summary><strong>Who Is DailyTag For? (Target Users)</strong></summary>
 
